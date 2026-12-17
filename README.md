@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0027-remove-element) |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0179-largest-number) |
 | [0204-count-primes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
@@ -48,6 +49,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0242-valid-anagram) |
@@ -61,6 +63,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0242-valid-anagram) |
@@ -103,6 +106,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Math
 |  |
@@ -223,4 +227,12 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
