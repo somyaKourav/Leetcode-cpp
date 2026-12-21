@@ -49,6 +49,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
@@ -80,6 +81,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0179-largest-number) |
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0204-count-primes) |
