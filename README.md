@@ -116,6 +116,7 @@
 | [0007-reverse-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0231-power-of-two) |
@@ -213,6 +214,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0070-climbing-stairs) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 ## Enumeration
 |  |
@@ -238,4 +240,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0169-majority-element) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
