@@ -128,6 +128,7 @@
 | [0292-nim-game](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0989-add-to-array-form-of-integer) |
@@ -178,6 +179,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
