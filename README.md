@@ -125,6 +125,7 @@
 | [0258-add-digits](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0326-power-of-three) |
 | [0628-maximum-product-of-three-numbers](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0989-add-to-array-form-of-integer) |
@@ -192,6 +193,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0326-power-of-three) |
 ## Number Theory
 |  |
 | ------- |
