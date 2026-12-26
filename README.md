@@ -42,6 +42,7 @@
 | [0125-valid-palindrome](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0680-valid-palindrome-ii) |
 | [1089-duplicate-zeros](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1089-duplicate-zeros) |
@@ -89,6 +90,7 @@
 | [0205-isomorphic-strings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0392-is-subsequence) |
 | [0434-number-of-segments-in-a-string](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0434-number-of-segments-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0680-valid-palindrome-ii) |
@@ -226,6 +228,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0070-climbing-stairs) |
+| [0392-is-subsequence](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 ## Enumeration
 |  |
