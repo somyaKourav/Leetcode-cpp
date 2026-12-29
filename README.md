@@ -11,6 +11,7 @@
 | [0204-count-primes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0561-array-partition](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0704-binary-search) |
@@ -42,6 +43,7 @@
 | [0125-valid-palindrome](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0680-valid-palindrome-ii) |
@@ -56,6 +58,7 @@
 | [0205-isomorphic-strings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0389-find-the-difference) |
 | [0791-custom-sort-string](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0791-custom-sort-string) |
 | [0890-find-and-replace-pattern](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0890-find-and-replace-pattern) |
@@ -70,6 +73,7 @@
 | [0179-largest-number](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0389-find-the-difference) |
 | [0561-array-partition](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0628-maximum-product-of-three-numbers) |
@@ -181,6 +185,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0069-sqrtx) |
+| [0349-intersection-of-two-arrays](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
