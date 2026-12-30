@@ -232,6 +232,7 @@
 ## Stack
 |  |
 | ------- |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Dynamic Programming
@@ -274,12 +275,14 @@
 | [0100-same-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0226-invert-binary-tree) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0226-invert-binary-tree) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
