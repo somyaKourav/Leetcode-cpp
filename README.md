@@ -20,6 +20,7 @@
 | [0867-transpose-matrix](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0867-transpose-matrix) |
 | [0890-find-and-replace-pattern](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0890-find-and-replace-pattern) |
 | [0976-largest-perimeter-triangle](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0989-add-to-array-form-of-integer) |
 | [1089-duplicate-zeros](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1089-duplicate-zeros) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -50,6 +51,7 @@
 | [0392-is-subsequence](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0680-valid-palindrome-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1089-duplicate-zeros) |
 | [2540-minimum-common-value](https://github.com/somyaKourav/Leetcode-cpp/tree/master/2540-minimum-common-value) |
 ## Hash Table
@@ -85,6 +87,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0791-custom-sort-string](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0791-custom-sort-string) |
 | [0976-largest-perimeter-triangle](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/somyaKourav/Leetcode-cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/somyaKourav/Leetcode-cpp/tree/master/1913-maximum-product-difference-between-two-pairs) |
